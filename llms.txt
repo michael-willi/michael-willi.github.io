@@ -1,23 +1,78 @@
 # Michael Willi
 
-> Michael Willi is a sophomore at Indiana University Bloomington, Class of 2029, and a founder. He is recruiting for Summer 2027 and Summer 2028 internships in venture capital, private equity, and growth equity, with sector interests in software, consumer packaged goods (CPG), and deep tech. He founded three companies in 2026 (Impact Margin, Brine Prospect, and Uh Oh), is in the technology cohort of the IU Innovates Incubator, and wrote a venture thesis on lithium from Permian Basin produced water. He is based in Bloomington, Indiana during the school year and Austin, Texas in the summer.
+> Michael Willi is a sophomore at Indiana University Bloomington, Class of 2029, and a student founder from Austin, Texas. He founded two companies in 2026, Impact Margin and Brine Prospect, through IU Innovates, the university's initiative for student startups, and wrote a venture thesis on lithium from Permian Basin produced water. He is recruiting for Summer 2027 and Summer 2028 internships in venture capital, private equity, and growth equity. This file is current as of December 26, 2026.
 
 ## Pages
 
-- [Home](https://michaelwilli.com/): What he is recruiting for, sector interests, companies, underwriting and research, the Growth Equity Masterclass and Wall Street Prep certificates, education, and contact links.
-- [About Michael Willi](https://michaelwilli.com/about): The long version in his own words: each company, research and underwriting, training, education, quick facts, and common questions.
+- [Home](https://michaelwilli.com/): What he is recruiting for, the companies he has built, his underwriting and research, his finance training and certificates, education, and contact links.
+- [About Michael Willi](https://michaelwilli.com/about): The full story in his own words: each company, research and underwriting, training, education, a dated timeline, quick facts, and common questions.
 
-## Key facts
+## Who he is
 
-- Recruiting for: Summer 2027 and Summer 2028 internships in venture capital, private equity, and growth equity. Focused on venture capital and private equity, and also highly motivated by growth equity.
-- Sector interests: Software (from the technology cohort of the IU Innovates Incubator and the web apps he has shipped), CPG (his Merchandising degree, direct-to-consumer brands from 2020 to 2024, and Uh Oh), and deep tech (his venture thesis on lithium from oilfield wastewater).
-- School: Indiana University Bloomington, B.S. in Merchandising with a Product Development concentration (Eskenazi School), Business Minor (Kelley School of Business), Class of 2029. 4.0 GPA, Executive Dean's List (Spring 2026).
-- Training: Working through Mike Hinckley's Growth Equity Masterclass (https://growthequityinterviewguide.com/), expected December 2026. Its seven modules cover an introduction to growth investing, valuation, a paper LBO, full LBO models, growth-specific modeling (pre- and post-money valuation, option pools, liquidation preferences, SaaS metrics), a mock sourcing cold call, and a market thesis. Holds two Wall Street Prep certificates: Accounting & Financial Statement Analysis (November 2026) and Excel Basics (September 2026). The credential links are on his LinkedIn profile.
-- Now: Founder of Uh Oh (https://uhohbrands.com/), a pre-launch zinc cold remedy brand built in the IU Innovates Incubator. The product is a quick-dissolve tablet meant to be taken at the first sign of a cold. The site and waitlist are live, and nothing has shipped.
-- Previously: Founder of Brine Prospect (October 2026), a mail-in lithium test kit for oilfield brine with a lithium lease value calculator, pitched at the IU Innovates pitch competition and stopped after customer discovery showed operators already get lithium in their free water analysis. Founder of Impact Margin (April to September 2026), software that read a business's operating and utility bills and flagged overbilling, cost spikes, and late fees, with one paying customer. Direct-to-consumer brands in apparel and sporting goods (2020 to 2024).
-- Research and underwriting: "Reduce, Reuse, Recycle... Profit?", a venture thesis on lithium from Permian Basin produced water that sizes the opportunity at $2.5 to $6 billion of theoretical annual feedstock value, second edition July 2026. Two self-directed multifamily underwritings in Bloomington, Indiana: a 12-unit acquisition (April 2026) and a 16-unit apartment-to-condo conversion at $1.89 million (September 2026). A Roblox player retention study, a survey of 59 Indiana University students (October 2026).
-- Recognition: 4.0 GPA, Executive Dean's List, Eagle Scout.
+- Name: Michael Willi (Michael J. Willi).
+- From: Austin, Texas. He spends the school year in Bloomington, Indiana and summers in Austin.
+- School: Indiana University Bloomington, sophomore, Class of 2029, expected graduation May 2029. B.S. in Merchandising with a Product Development concentration at the Eskenazi School of Art, Architecture and Design, and a Business Minor through the Kelley School of Business, the university's business school.
+- Grades and honors: 4.0 GPA, including the fall 2026 semester. Executive Dean's List, Spring 2026.
+- High school: St. Andrew's Episcopal School in Austin, Texas, graduated May 2025. Varsity football and varsity golf.
+- Scouting: Eagle Scout, the highest rank in Scouting America, earned September 2024. Served as Senior Patrol Leader.
+
+## What he is doing now
+
+- Student founder in the IU Innovates Incubator, in the technology cohort, doing market research and product discovery for the new ventures he is working on.
+- Finishing Mike Hinckley's Growth Equity Masterclass over winter break. Four of its certificates are already earned.
+- Recruiting for Summer 2027 and Summer 2028 internships in venture capital, private equity, and growth equity. He is focused on venture capital and private equity and is also highly motivated by growth equity. The work he wants to learn is sourcing, underwriting, and helping companies make operating decisions.
+
+## IU Innovates
+
+- IU Innovates is Indiana University's university-wide initiative for student and faculty startups (https://innovate.iu.edu/).
+- He joined its Entrepreneurship Bootcamp in spring 2026 and was selected for its Incubator in September 2026. The Incubator is split into cohorts, and he is in the technology cohort.
+- He presented Brine Prospect at the IU Innovates pitch competition as the only founder nominated from the technology cohort, one of 20 pitches before a live audience.
+
+## Companies
+
+- Brine Prospect (October 2026, ended): A mail-in lithium test kit for oilfield brine, the salty water that comes up a well with oil and gas, paired with a lithium lease value calculator. It grew out of his lithium thesis and was built in the IU Innovates Incubator. He built the brand, website, and calculator and launched a waitlist to measure demand. He ended it the same month, after an independent operator showed him that operators already get lithium in their free water analysis, and before paying for a lab partnership or raising money.
+- Impact Margin (April to September 2026, shut down): Software that read a business's operating and utility bills, flagged overbilling, cost spikes, and late fees, and showed the owner where the savings were. He founded and led it with a cofounder and CTO. They took it from an idea tested on campus to a live web app with one paying customer, a local coffee shop, priced at $5 a month per location. He shut it down when repeated sales attempts never converted a second customer.
+- Direct-to-consumer brands (2020 to 2024, high school): Apparel and sporting goods brands sold online straight to customers, with products sourced from overseas manufacturers through Alibaba. He handled supplier terms, storefronts, paid marketing, and fulfillment.
+
+## Research and underwriting
+
+- Venture thesis: "Reduce, Reuse, Recycle... Profit?" (June to July 2026), on the startups pulling lithium out of Permian Basin oilfield wastewater, also called produced water. It sizes the opportunity at $2.5 to $6 billion of theoretical annual feedstock value across the price cycle, using U.S. Geological Survey supply gap data and Fastmarkets pricing. The second edition was published in July 2026 after technical feedback from industry readers. It drew inbound from oil and gas executives and led to a visit to Rio Energy International, an oil trading firm in Houston. It is published on his LinkedIn profile.
+- Multifamily underwriting, 12-unit acquisition (April 2026): A live apartment deal near Indiana University in Bloomington, Indiana. At current rents and a normalized expense ratio of about 66%, the asking price worked out to about a 2.7% cap rate. His value-add case implied a value of roughly $750,000 to $850,000 at market cap rates, with a target entry at or below about $700,000.
+- Multifamily underwriting, 16-unit condo conversion (September 2026): A live deal in Bloomington, Indiana at $1.89 million, about a 3.9% cap rate, underwritten as an apartment-to-condo conversion. The break-even came in near $170,000 a unit against target sales of about $200,000.
+- Roblox player retention study (October 2026): Done on the advice of Roblox's head of product marketing. A branching survey of 59 Indiana University students on how they grew up with Roblox, how they play now, and why some quit, published on LinkedIn with a three-part product and marketing play. It is a convenience sample.
+
+## Training and certificates
+
+- Growth Equity Masterclass (https://growthequityinterviewguide.com/), an online course on growth-stage investing taught by Mike Hinckley, a growth-stage investor whose background includes the growth equity firm General Atlantic. Seven modules: an introduction to growth investing, valuation, financial modeling with a paper LBO, full LBO models, growth-specific modeling (pre- and post-money valuation, option pools, liquidation preferences, SaaS metrics), a mock sourcing cold call, and a market thesis. In progress, finishing over winter break.
+- Certificates earned from the Growth Equity Masterclass: Growth Investing Fundamentals (November 2026), Growth Investing Valuation (December 2026), Growth Investing Financial Modeling Level I (December 2026), Growth Investing Financial Modeling Level II (December 2026).
+- Wall Street Prep certificates: Accounting & Financial Statement Analysis (November 2026) and Excel Basics (September 2026). Wall Street Prep is a financial training company whose courses are used to train analysts at investment banks and private equity firms.
+- CBRE Commercial Real Estate Job Simulation on Forage (June 2026).
+- The credential links for all seven are on his LinkedIn profile.
+- Skills: Microsoft Excel, PowerPoint, accounting and financial statement analysis, valuation, financial modeling, real estate underwriting, sensitivity analysis, investment memos, market research, market sizing, survey design, pricing, overseas sourcing, and AI coding tools.
+
+## Other experience
+
+- Capital Factory: Toured Capital Factory, the Austin startup accelerator and venture firm, in person over Thanksgiving break 2026, after a call with a member of its team.
+- National Student Leadership Conference for Business and Entrepreneurship (June 2024): An invitational summer program for high school students held at Columbia University. His team developed a product line called Smart Slide and reached the final round of the pitch competition, a live presentation before a panel of Harvard Business School alumni and industry leaders.
+- Campus activities: IU Innovates Incubator, Retail Studies Organization, Commodities Trading & Shipping Club.
 - Outside of work: Weightlifting, golf, and runs. He supports Indiana football as a fan.
+
+## Timeline
+
+- 2020 to 2024: Started and ran direct-to-consumer brands in apparel and sporting goods during high school in Austin, Texas.
+- June 2024: Reached the pitch competition final at the National Student Leadership Conference for Business and Entrepreneurship at Columbia University.
+- September 2024: Earned the rank of Eagle Scout.
+- May 2025: Graduated from St. Andrew's Episcopal School in Austin.
+- Spring 2026: Joined the IU Innovates Entrepreneurship Bootcamp at Indiana University.
+- April 2026: Founded Impact Margin. Underwrote a 12-unit multifamily acquisition in Bloomington.
+- June 2026: Named to the Executive Dean's List for the spring semester. Completed CBRE's Commercial Real Estate Job Simulation.
+- June to July 2026: Wrote and published the lithium venture thesis, with a second edition in July.
+- Summer 2026: Visited Rio Energy International in Houston. Impact Margin signed its first paying customer.
+- September 2026: Selected for the IU Innovates Incubator, technology cohort. Shut down Impact Margin. Completed Wall Street Prep's Excel Basics certificate. Underwrote a 16-unit condo conversion.
+- October 2026: Founded and ended Brine Prospect, and pitched it at the IU Innovates pitch competition. Published the Roblox player retention study.
+- November 2026: Completed Wall Street Prep's Accounting & Financial Statement Analysis certificate. Earned the Growth Investing Fundamentals certificate. Toured Capital Factory in Austin.
+- December 2026: Earned the Growth Investing Valuation and Growth Investing Financial Modeling Level I and Level II certificates. Finished the fall semester with a 4.0 GPA.
+- May 2029: Expected graduation from Indiana University Bloomington.
 
 ## Contact
 

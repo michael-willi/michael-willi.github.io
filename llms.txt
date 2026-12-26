@@ -36,7 +36,7 @@
 
 ## Research and underwriting
 
-- Venture thesis: "Reduce, Reuse, Recycle... Profit?" (June to July 2026), on the startups pulling lithium out of Permian Basin oilfield wastewater, also called produced water. It sizes the opportunity at $2.5 to $6 billion of theoretical annual feedstock value across the price cycle, using U.S. Geological Survey supply gap data and Fastmarkets pricing. The second edition was published in July 2026 after technical feedback from industry readers. It drew inbound from oil and gas executives and led to a visit to Rio Energy International, an oil trading firm in Houston. It is published on his LinkedIn profile.
+- Venture thesis: "Reduce, Reuse, Recycle... Profit?" (June to July 2026), on the startups pulling lithium out of Permian Basin oilfield wastewater, also called produced water. It sizes the opportunity at $2.5 to $6 billion of theoretical annual feedstock value across the price cycle, using U.S. Geological Survey supply gap data and Fastmarkets pricing. The second edition was published in July 2026 after technical feedback from industry readers. It drew inbound from oil and gas executives and led to a shadow day on Rio Energy International's oil trading desk in Houston. It is published on his LinkedIn profile.
 - Multifamily underwriting, 12-unit acquisition (April 2026): A live apartment deal near Indiana University in Bloomington, Indiana. At current rents and a normalized expense ratio of about 66%, the asking price worked out to about a 2.7% cap rate. His value-add case implied a value of roughly $750,000 to $850,000 at market cap rates, with a target entry at or below about $700,000.
 - Multifamily underwriting, 16-unit condo conversion (September 2026): A live deal in Bloomington, Indiana at $1.89 million, about a 3.9% cap rate, underwritten as an apartment-to-condo conversion. The break-even came in near $170,000 a unit against target sales of about $200,000.
 - Roblox player retention study (October 2026): Done on the advice of Roblox's head of product marketing. A branching survey of 59 Indiana University students on how they grew up with Roblox, how they play now, and why some quit, published on LinkedIn with a three-part product and marketing play. It is a convenience sample.
@@ -67,7 +67,7 @@
 - April 2026: Founded Impact Margin. Underwrote a 12-unit multifamily acquisition in Bloomington.
 - June 2026: Named to the Executive Dean's List for the spring semester. Completed CBRE's Commercial Real Estate Job Simulation.
 - June to July 2026: Wrote and published the lithium venture thesis, with a second edition in July.
-- Summer 2026: Visited Rio Energy International in Houston. Impact Margin signed its first paying customer.
+- Summer 2026: Spent a shadow day on Rio Energy International's oil trading desk in Houston. Impact Margin signed its first paying customer.
 - September 2026: Selected for the IU Innovates Incubator, technology cohort. Shut down Impact Margin. Completed Wall Street Prep's Excel Basics certificate. Underwrote a 16-unit condo conversion.
 - October 2026: Founded and ended Brine Prospect, and pitched it at the IU Innovates pitch competition. Published the Roblox player retention study.
 - November 2026: Completed Wall Street Prep's Accounting & Financial Statement Analysis certificate. Earned the Growth Investing Fundamentals certificate. Toured Capital Factory in Austin.
@@ -78,4 +78,3 @@
 
 - Email: michael@michaelwilli.com
 - [LinkedIn](https://www.linkedin.com/in/michael-willi/)
-- [GitHub](https://github.com/michael-willi)
